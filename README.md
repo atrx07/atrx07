@@ -31,7 +31,7 @@ I like turning ambitious ideas into systems that can survive contact with real u
 <tr>
 <td>
 
-### [N### [Traelyx](https://github.com/atrx07/Traelyx)
+### [Traelyx](https://github.com/atrx07/Traelyx)
 
 **An open-source, local-first Android platform for driving telemetry and driver intelligence.** Traelyx is being built to record and analyze trips, explain driver behavior, and deliver history and synchronized replay without requiring an account or mandatory cloud access. Its foundation combines Flutter and Dart with Riverpod, `go_router`, Drift, and a versioned Kotlin recorder bridge.
 
