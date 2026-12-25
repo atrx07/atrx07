@@ -206,6 +206,18 @@ working_style: Build it, test it on the real target, then keep refining.
 
 ---
 
+## `TOKEN BURN`
+
+<div align="center">
+
+<a href="https://tokscale.ai/u/atrx07">
+  <img src="https://tokscale.ai/api/embed/atrx07/svg?template=blueprint&color=green&theme=dark&period=all&sort=tokens&rank=plain&tokens=compact&cost=compact" alt="atrx07 Tokscale token usage" width="640" />
+</a>
+
+</div>
+
+---
+
 <div align="center">
 
 ```
