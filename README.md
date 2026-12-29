@@ -200,7 +200,7 @@ working_style: Build it, test it on the real target, then keep refining.
 
 <br/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=atrx07&layout=compact&theme=dark&title_color=E8FF6B&text_color=ffffff&bg_color=0d1117&hide_border=true" alt="atrx07 most-used languages" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=atrx07&layout=compact&theme=dark&title_color=E8FF6B&text_color=ffffff&bg_color=0d1117&hide_border=true" alt="atrx07 most-used languages" />
 
 </div>
 
